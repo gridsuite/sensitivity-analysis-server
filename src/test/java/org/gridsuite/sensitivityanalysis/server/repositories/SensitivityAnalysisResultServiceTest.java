@@ -9,7 +9,7 @@ package org.gridsuite.sensitivityanalysis.server.repositories;
 import com.powsybl.contingency.Contingency;
 import com.powsybl.contingency.ContingencyContext;
 import com.powsybl.sensitivity.*;
-import com.vladmihalcea.sql.SQLStatementCountValidator;
+import io.hypersistence.utils.jdbc.validator.SQLStatementCountValidator;
 import org.apache.commons.compress.utils.Lists;
 import org.gridsuite.sensitivityanalysis.server.dto.SensitivityAnalysisStatus;
 import org.gridsuite.sensitivityanalysis.server.dto.SensitivityOfTo;

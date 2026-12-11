@@ -15,7 +15,7 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.zip.ZipInputStream;
 
-import static com.vladmihalcea.sql.SQLStatementCountValidator.*;
+import static io.hypersistence.utils.jdbc.validator.SQLStatementCountValidator.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
@@ -29,7 +29,7 @@ public final class TestUtils {
 
     public static final String DEFAULT_PROVIDER = "OpenLoadFlow";
 
-    public static void assertRequestsCount(long select, long insert, long update, long delete) {
+    public static void assertRequestsCount(int select, int insert, int update, int delete) {
         assertSelectCount(select);
         assertInsertCount(insert);
         assertUpdateCount(update);
