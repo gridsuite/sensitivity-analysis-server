@@ -60,7 +60,7 @@
         <!-- FIXME: to be removed at next gridsuite-dependencies upgrade  -->
         <gridsuite-filter.version>2.0.0</gridsuite-filter.version>
         <!-- FIXME: to be removed at next gridsuite-dependencies upgrade  -->
-        <powsybl-network-store.version>1.52.0</powsybl-network-store.version>
+        <powsybl-network-store.version>1.54.0-SNAPSHOT</powsybl-network-store.version>
     </properties>
 
     <build>
@@ -213,6 +213,11 @@
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-micrometer-tracing-opentelemetry</artifactId>
+            <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
