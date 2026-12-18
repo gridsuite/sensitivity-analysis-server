@@ -30,13 +30,15 @@ public class RestClientConfig {
 
     @Bean
     public RestClient restClient(RestClient.Builder builder) {
-        return builder.messageConverters(httpMessageConverters -> {
-            for (int i = 0; i < httpMessageConverters.size(); i++) {
-                if (httpMessageConverters.get(i) instanceof MappingJackson2HttpMessageConverter) {
-                    httpMessageConverters.set(i, mappingJackson2HttpMessageConverter());
+        return builder.configureMessageConverters(convertersBuilder ->
+            convertersBuilder.configureMessageConvertersList(httpMessageConverters -> {
+                for (int i = 0; i < httpMessageConverters.size(); i++) {
+                    if (httpMessageConverters.get(i) instanceof MappingJackson2HttpMessageConverter) {
+                        httpMessageConverters.set(i, mappingJackson2HttpMessageConverter());
+                    }
                 }
-            }
-        }).build();
+            })
+        ).build();
     }
 
     private MappingJackson2HttpMessageConverter mappingJackson2HttpMessageConverter() {
